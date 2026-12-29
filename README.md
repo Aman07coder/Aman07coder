@@ -28,6 +28,8 @@ I'm a final-year engineering student at **IIT (BHU), Varanasi (2027)**, interest
 | **[URL Shortener](https://github.com/Aman07coder/url-shortener)** · [Design notes](https://github.com/Aman07coder/url-shortener/blob/main/DESIGN.md) | REST API with custom aliases, expiry, click analytics, rate limiting and integration tests. <br/> `React` · `Express` · `MongoDB` · `Vitest` |
 | **[Developer Portfolio](https://github.com/Aman07coder/aman-portfolio)** · [Live site](https://aman-portfolio-two-phi.vercel.app) | Interactive 3D portfolio with algorithm visualizations, simulated system design experiments and project playgrounds. <br/> `JavaScript` · `HTML` · `CSS` |
 
+**Additional data projects:** [Olist Marketplace Analytics](https://github.com/Aman07coder/Olist-Marketplace-Analytics) (SQL, Python and Power BI) · [Telco Churn Analysis](https://github.com/Aman07coder/Telco-Churn-Analysis) (EDA, classification and Power BI).
+
 ### Technical toolkit
 
 **Languages**
