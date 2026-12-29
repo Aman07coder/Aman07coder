@@ -5,7 +5,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman-kumar-quixotic07/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aman07coder/aman-portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://aman-portfolio-two-phi.vercel.app)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/quixotic_0777/)
 
 </div>
@@ -26,7 +26,7 @@ I'm a final-year engineering student at **IIT (BHU), Varanasi (2027)**, interest
 | **[CodeXShare](https://github.com/Aman07coder/codeXShare)** · [Demo](https://code-x-share.vercel.app) | Room-based collaborative code editor with Socket.IO, live presence and late-joiner code synchronization. <br/> `React` · `Node.js` · `Express` · `Socket.IO` |
 | **[FinanceApp](https://github.com/Aman07coder/FinanceApp)** · [Demo](https://finance-app-tau-self.vercel.app) | Authenticated expense tracking, budget management and aggregated spending dashboards. <br/> `Next.js` · `Clerk` · `PostgreSQL` · `Drizzle ORM` |
 | **[URL Shortener](https://github.com/Aman07coder/url-shortener)** · [Design notes](https://github.com/Aman07coder/url-shortener/blob/main/DESIGN.md) | REST API with custom aliases, expiry, click analytics, rate limiting and integration tests. <br/> `React` · `Express` · `MongoDB` · `Vitest` |
-| **[Developer Portfolio](https://github.com/Aman07coder/aman-portfolio)** | Interactive 3D portfolio with algorithm visualizations, simulated system design experiments and project playgrounds. <br/> `JavaScript` · `HTML` · `CSS` |
+| **[Developer Portfolio](https://github.com/Aman07coder/aman-portfolio)** · [Live site](https://aman-portfolio-two-phi.vercel.app) | Interactive 3D portfolio with algorithm visualizations, simulated system design experiments and project playgrounds. <br/> `JavaScript` · `HTML` · `CSS` |
 
 ### Technical toolkit
 
