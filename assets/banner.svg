@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Aman Kumar — Software Developer</title>
+<desc id="desc">Backend engineering, real-time systems, and problem solving. IIT BHU Varanasi.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080E1A"/><stop offset="1" stop-color="#111C34"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#62D9FF"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8098C8" stroke-opacity=".075"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#2563EB" stop-opacity=".24"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="20" fill="url(#grid)"/>
+<ellipse cx="1010" cy="190" rx="300" ry="210" fill="url(#glow)"/>
+<rect x="1.5" y="1.5" width="1197" height="337" rx="19" fill="none" stroke="#28384F" stroke-width="3"/>
+<rect x="46" y="38" width="44" height="5" rx="2.5" fill="#62D9FF"/>
+<text x="104" y="44" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" fill="#A0B4CE" letter-spacing="3">SOFTWARE DEVELOPER</text>
+<text x="45" y="129" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-3" fill="#F0F5FF">Aman Kumar</text>
+<text x="48" y="173" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#B6C7DB">Backend engineering · Real-time systems · Problem solving</text>
+<path d="M48 205H662" stroke="#314259"/>
+<text x="48" y="242" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" fill="#62D9FF">IIT (BHU), Varanasi</text>
+<text x="48" y="280" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" fill="#91A8C5">Building practical software, one system at a time.</text>
+<g transform="translate(845 67)" fill="none">
+<rect width="303" height="208" rx="13" fill="#0D1526" stroke="#3B4C65" stroke-width="1.5"/>
+<rect width="303" height="35" rx="13" fill="#18243A"/><path d="M0 35H303" stroke="#3B4C65"/>
+<circle cx="18" cy="17" r="4" fill="#F87171"/><circle cx="32" cy="17" r="4" fill="#FBBF24"/><circle cx="46" cy="17" r="4" fill="#34D399"/>
+<text x="62" y="22" font-family="monospace" font-size="12" fill="#A0B4CE">aman@dev:~</text>
+<text x="18" y="68" font-family="monospace" font-size="16" fill="#62D9FF">$ whoami</text>
+<text x="18" y="96" font-family="monospace" font-size="15" fill="#DDE8F7">software developer</text>
+<text x="18" y="130" font-family="monospace" font-size="16" fill="#62D9FF">$ focus</text>
+<text x="18" y="158" font-family="monospace" font-size="15" fill="#DDE8F7">build · debug · learn</text>
+<rect x="18" y="177" width="10" height="17" rx="1" fill="#A78BFA"/>
+</g>
+<rect x="0" y="334" width="1200" height="6" rx="3" fill="url(#accent)"/>
+</svg>
