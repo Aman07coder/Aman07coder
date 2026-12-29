@@ -59,6 +59,8 @@ I'm a final-year engineering student at **IIT (BHU), Varanasi (2027)**, interest
 
 ### Competitive programming
 
+**1,000+ problems solved · 60+ contests participated in** — as recorded in my [portfolio](https://github.com/Aman07coder/aman-portfolio).
+
 | Platform | Profile |
 | :--- | :--- |
 | Codeforces | [`_Quixotic_`](https://codeforces.com/profile/_Quixotic_) · Specialist |
@@ -68,13 +70,12 @@ I'm a final-year engineering student at **IIT (BHU), Varanasi (2027)**, interest
 ### GitHub activity
 
 <div align="center">
-  <a href="https://github.com/Aman07coder?tab=repositories">
-    <img alt="GitHub activity statistics" width="47%" src="https://github-readme-stats.vercel.app/api?username=Aman07coder&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1526&amp;title_color=62D9FF&amp;text_color=DDE8F7&amp;icon_color=A78BFA&amp;hide_rank=true"/>
-  </a>
   <a href="https://github.com/Aman07coder">
-    <img alt="GitHub contribution streak" width="50%" src="https://streak-stats.demolab.com?user=Aman07coder&amp;hide_border=true&amp;background=0D1526&amp;ring=62D9FF&amp;fire=A78BFA&amp;currStreakLabel=62D9FF&amp;sideLabels=DDE8F7&amp;currStreakNum=DDE8F7&amp;sideNums=DDE8F7&amp;dates=91A8C5"/>
+    <img alt="GitHub contribution streak" width="80%" src="https://streak-stats.demolab.com?user=Aman07coder&amp;hide_border=true&amp;background=0D1526&amp;ring=62D9FF&amp;fire=A78BFA&amp;currStreakLabel=62D9FF&amp;sideLabels=DDE8F7&amp;currStreakNum=DDE8F7&amp;sideNums=DDE8F7&amp;dates=91A8C5"/>
   </a>
 </div>
+
+[Explore my repositories](https://github.com/Aman07coder?tab=repositories) · [View contribution history](https://github.com/Aman07coder#js-contribution-activity)
 
 ---
 
